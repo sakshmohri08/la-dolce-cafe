@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | La Dolce Café, Palolem Beach</title>
+  <meta name="description" content="La Dolce Café menu: espresso and coffee, breakfast, wood-fired pizza and pasta, Italian desserts and fresh drinks.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="nav-logo"><img src="images/logo-wordmark.png" alt="La Dolce Café logo"></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reserve.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner banner-menu">
+      <div class="container">
+        <span class="eyebrow">Mangia bene</span>
+        <h1>Our Menu</h1>
+        <p>Italian classics, beach-café favourites and fresh drinks. Served all day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-category="all">All</button>
+          <button class="tab-btn" data-category="coffee">Coffee</button>
+          <button class="tab-btn" data-category="breakfast">Breakfast</button>
+          <button class="tab-btn" data-category="pizza">Pizza &amp; Pasta</button>
+          <button class="tab-btn" data-category="dolci">Dolci</button>
+          <button class="tab-btn" data-category="drinks">Drinks</button>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=200&h=200&q=70" alt="Espresso" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Espresso</h3><span class="dots-line"></span><span class="price">₹150</span></div>
+              <p>Single or double shot, short and intense.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=200&h=200&q=70" alt="Classic Cappuccino" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Classic Cappuccino</h3><span class="dots-line"></span><span class="price">₹220</span></div>
+              <p>Espresso, steamed milk, thick foam, cocoa dust.</p>
+              <span class="tag veg">Veg</span> <span class="tag chef">Chef's pick</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=200&h=200&q=70" alt="Café Latte" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Café Latte</h3><span class="dots-line"></span><span class="price">₹240</span></div>
+              <p>Smooth and milky. Ask for hazelnut or vanilla.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=200&h=200&q=70" alt="Iced Spanish Latte" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Iced Spanish Latte</h3><span class="dots-line"></span><span class="price">₹280</span></div>
+              <p>Espresso over ice with condensed milk.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="breakfast">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=200&h=200&q=70" alt="Uovo Toast" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Uovo Toast</h3><span class="dots-line"></span><span class="price">₹360</span></div>
+              <p>Sourdough, fried egg, rocket, parmesan, chilli oil.</p>
+              
+            </div>
+          </div>
+          <div class="menu-item" data-category="breakfast">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=200&h=200&q=70" alt="Sunrise Bowl" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Sunrise Bowl</h3><span class="dots-line"></span><span class="price">₹420</span></div>
+              <p>Avocado, eggs, roasted veg, greens and lemon dressing.</p>
+              
+            </div>
+          </div>
+          <div class="menu-item" data-category="breakfast">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=200&h=200&q=70" alt="Buddha Salad Bowl" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Buddha Salad Bowl</h3><span class="dots-line"></span><span class="price">₹390</span></div>
+              <p>Quinoa, chickpeas, greens, seeds and tahini.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=200&h=200&q=70" alt="Pizza Margherita" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Pizza Margherita</h3><span class="dots-line"></span><span class="price">₹520</span></div>
+              <p>San Marzano tomato, fior di latte, basil.</p>
+              <span class="tag veg">Veg</span> <span class="tag chef">Chef's pick</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=200&h=200&q=70" alt="Pizza Diavola" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Pizza Diavola</h3><span class="dots-line"></span><span class="price">₹620</span></div>
+              <p>Spicy salami, tomato, mozzarella, chilli honey.</p>
+              
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=200&h=200&q=70" alt="Pizza Verdure" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Pizza Verdure</h3><span class="dots-line"></span><span class="price">₹580</span></div>
+              <p>Grilled peppers, olives, rocket, mozzarella.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=200&h=200&q=70" alt="Penne all'Arrabbiata" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Penne all'Arrabbiata</h3><span class="dots-line"></span><span class="price">₹480</span></div>
+              <p>Penne in a fiery garlic and tomato sauce.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=200&h=200&q=70" alt="Pasta Primavera" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Pasta Primavera</h3><span class="dots-line"></span><span class="price">₹520</span></div>
+              <p>Farfalle, seasonal vegetables, basil pesto.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=200&h=200&q=70" alt="Polpette al Sugo" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Polpette al Sugo</h3><span class="dots-line"></span><span class="price">₹560</span></div>
+              <p>Beef-and-pork meatballs in slow-cooked tomato.</p>
+              
+            </div>
+          </div>
+          <div class="menu-item" data-category="dolci">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=200&h=200&q=70" alt="House Tiramisu" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>House Tiramisu</h3><span class="dots-line"></span><span class="price">₹320</span></div>
+              <p>Mascarpone, espresso, savoiardi, cocoa.</p>
+              <span class="tag veg">Veg</span> <span class="tag chef">Chef's pick</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="dolci">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=200&h=200&q=70" alt="Panna Cotta alle Fragole" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Panna Cotta alle Fragole</h3><span class="dots-line"></span><span class="price">₹290</span></div>
+              <p>Vanilla panna cotta with fresh strawberries.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="dolci">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=200&h=200&q=70" alt="Gelato Coppa" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Gelato Coppa</h3><span class="dots-line"></span><span class="price">₹260</span></div>
+              <p>Three scoops, nuts and a wafer. Ask for today's flavours.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="dolci">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=200&h=200&q=70" alt="Bomboloni" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Bomboloni</h3><span class="dots-line"></span><span class="price">₹240</span></div>
+              <p>Italian doughnuts, sugared and glazed, made fresh.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=200&h=200&q=70" alt="Mint &amp; Lime Cooler" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Mint &amp; Lime Cooler</h3><span class="dots-line"></span><span class="price">₹200</span></div>
+              <p>Fresh mint, lime, a little sugar, soda.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=200&h=200&q=70" alt="Fresh Orange Juice" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Fresh Orange Juice</h3><span class="dots-line"></span><span class="price">₹180</span></div>
+              <p>Squeezed to order. Nothing added.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?auto=format&fit=crop&w=200&h=200&q=70" alt="Limonata" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Limonata</h3><span class="dots-line"></span><span class="price">₹190</span></div>
+              <p>Italian-style lemonade with mint.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=200&h=200&q=70" alt="Strawberry Shake" loading="lazy">
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h3>Strawberry Shake</h3><span class="dots-line"></span><span class="price">₹260</span></div>
+              <p>Fresh strawberries, milk and vanilla gelato.</p>
+              <span class="tag veg">Veg</span>
+            </div>
+          </div>
+        </div>
+        <p class="menu-note">All prices in ₹ and exclusive of taxes. Please tell us about any allergies when you order.</p>
+        <div class="center mt-40">
+          <a href="reserve.html" class="btn btn-dark">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-transparent.png" alt="La Dolce Café logo" class="footer-logo">
+          <p>An Italian café on the sand at Palolem Beach. Espresso in the morning, pizza by sunset, gelato any time.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reserve.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Palolem Beach Road</li>
+            <li>Canacona, South Goa 403702</li>
+            <li>Open daily · 8 AM – 11 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+            <li><a href="mailto:hello@ladolcegoa.in">hello@ladolcegoa.in</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram · @ladolce.palolem</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> La Dolce Café, Palolem. All rights reserved.</span>
+        <span>Photos: Unsplash · Website by Sakshm Ohri</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/919999999999?text=Hi%20La%20Dolce!" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.6C29.1 8.6 23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.1 9.9 10 5.1 16 5.1s10.9 4.8 10.9 10.6S21.9 26.1 16 26.1zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

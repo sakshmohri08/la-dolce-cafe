@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table | La Dolce Café, Palolem Beach</title>
+  <meta name="description" content="Book a table at La Dolce Café on Palolem Beach, Goa. Choose beachfront, sunset deck or indoor seating and confirm on WhatsApp.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="nav-logo"><img src="images/logo-wordmark.png" alt="La Dolce Café logo"></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reserve.html" class="nav-cta active">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner banner-reserve">
+      <div class="container">
+        <span class="eyebrow">Reservations</span>
+        <h1>Reserve a Table</h1>
+        <p>Fill in the form and it opens WhatsApp with your booking ready to send. We confirm within minutes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container reserve-layout">
+        <div class="form-card reveal">
+          <h2>Book your table</h2>
+          <p>Walk-ins are always welcome. Booking is best for weekends and the sunset deck.</p>
+
+          <form id="reservation-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full name *</label>
+                <input type="text" id="name" placeholder="Your name" autocomplete="name">
+                <span class="error-msg">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" placeholder="10-digit mobile number" autocomplete="tel">
+                <span class="error-msg">Please enter a valid phone number.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date *</label>
+                <input type="date" id="date">
+                <span class="error-msg">Please choose today or a future date.</span>
+              </div>
+              <div class="form-group">
+                <label for="time">Time *</label>
+                <select id="time">
+                  <option value="">Select a time</option>
+                  <option>8:00 AM</option>
+                  <option>8:30 AM</option>
+                  <option>9:00 AM</option>
+                  <option>9:30 AM</option>
+                  <option>10:00 AM</option>
+                  <option>10:30 AM</option>
+                  <option>11:00 AM</option>
+                  <option>11:30 AM</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>2:00 PM</option>
+                  <option>2:30 PM</option>
+                  <option>3:00 PM</option>
+                  <option>3:30 PM</option>
+                  <option>4:00 PM</option>
+                  <option>4:30 PM</option>
+                  <option>5:00 PM</option>
+                  <option>5:30 PM</option>
+                  <option>6:00 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+                  <option>10:00 PM</option>
+                  <option>10:30 PM</option>
+                </select>
+                <span class="error-msg">Please choose a time.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Guests *</label>
+                <select id="guests">
+                  <option value="">How many?</option>
+                  <option value="1">1 guest</option>
+                  <option value="2">2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5 guests</option>
+                  <option value="6">6 guests</option>
+                  <option value="7">7 guests</option>
+                  <option value="8">8 guests</option>
+                  <option value="9">9 guests</option>
+                  <option value="10">10 guests</option>
+                  <option value="10+">More than 10</option>
+                </select>
+                <span class="error-msg">Please choose the number of guests.</span>
+              </div>
+              <div class="form-group">
+                <label for="occasion">Occasion</label>
+                <select id="occasion">
+                  <option value="">None</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Date night</option>
+                  <option>Family get-together</option>
+                  <option>Work / business</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Seating preference</label>
+              <div class="seating-options">
+                <input type="radio" name="seating" id="seat-beach" value="Beachfront" checked>
+                <label for="seat-beach">🏖️ Beachfront</label>
+                <input type="radio" name="seating" id="seat-deck" value="Sunset deck">
+                <label for="seat-deck">🌅 Sunset deck</label>
+                <input type="radio" name="seating" id="seat-indoor" value="Indoor">
+                <label for="seat-indoor">☕ Indoor</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Special requests</label>
+              <textarea id="notes" rows="3" placeholder="Allergies, high chair, cake for a celebration..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark">Send Booking on WhatsApp</button>
+            <div class="form-success" role="status">
+              ✓ WhatsApp is opening with your booking details. Just press <strong>Send</strong> and we'll confirm your table shortly.
+            </div>
+          </form>
+        </div>
+
+        <aside class="reveal">
+          <div class="contact-card">
+            <h3>Visit &amp; Contact</h3>
+            <ul class="contact-list">
+              <li><span class="ci">📍</span><div><small>Address</small>Palolem Beach Road, Canacona, South Goa 403702</div></li>
+              <li><span class="ci">🕗</span><div><small>Hours</small>Mon–Fri 8 AM – 11 PM<br>Sat–Sun 7:30 AM – 11:30 PM</div></li>
+              <li><span class="ci">📞</span><div><small>Phone &amp; WhatsApp</small><a href="tel:+919999999999">+91 99999 99999</a></div></li>
+              <li><span class="ci">✉️</span><div><small>Email</small><a href="mailto:hello@ladolcegoa.in">hello@ladolcegoa.in</a></div></li>
+            </ul>
+            <a href="https://wa.me/919999999999?text=Hi%20La%20Dolce!" class="btn btn-primary" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <div class="map">
+            <iframe src="https://www.google.com/maps?q=Palolem+Beach,+Canacona,+Goa&amp;output=embed" title="Map of Palolem Beach, Goa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-transparent.png" alt="La Dolce Café logo" class="footer-logo">
+          <p>An Italian café on the sand at Palolem Beach. Espresso in the morning, pizza by sunset, gelato any time.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reserve.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Palolem Beach Road</li>
+            <li>Canacona, South Goa 403702</li>
+            <li>Open daily · 8 AM – 11 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+            <li><a href="mailto:hello@ladolcegoa.in">hello@ladolcegoa.in</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram · @ladolce.palolem</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> La Dolce Café, Palolem. All rights reserved.</span>
+        <span>Photos: Unsplash · Website by Sakshm Ohri</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/919999999999?text=Hi%20La%20Dolce!" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.6C29.1 8.6 23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.1 9.9 10 5.1 16 5.1s10.9 4.8 10.9 10.6S21.9 26.1 16 26.1zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | La Dolce Café, Palolem Beach</title>
+  <meta name="description" content="Photos of La Dolce Café on Palolem Beach, Goa: food, coffee, the café and the beach.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="nav-logo"><img src="images/logo-wordmark.png" alt="La Dolce Café logo"></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="reserve.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner banner-gallery">
+      <div class="container">
+        <span class="eyebrow">Gallery</span>
+        <h1>Life at La Dolce</h1>
+        <p>Food, coffee and the beach we're lucky to call home. Tap any photo to enlarge it.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="food">Food</button>
+          <button class="filter-btn" data-filter="coffee">Coffee</button>
+          <button class="filter-btn" data-filter="ambience">Beach &amp; Ambience</button>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-type="ambience">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70" alt="Sunset over Palolem" loading="lazy">
+            <figcaption>Sunset over Palolem</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="food">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1600&q=70" alt="Margherita from the wood-fired oven" loading="lazy">
+            <figcaption>Margherita from the wood-fired oven</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="coffee">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=70" alt="Coffee for the table" loading="lazy">
+            <figcaption>Coffee for the table</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="ambience">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1600&q=70" alt="Our stretch of beach" loading="lazy">
+            <figcaption>Our stretch of beach</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="food">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1600&q=70" alt="House tiramisu" loading="lazy">
+            <figcaption>House tiramisu</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="coffee">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=1600&q=70" alt="The classic cappuccino" loading="lazy">
+            <figcaption>The classic cappuccino</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="ambience">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=70" alt="Inside the café" loading="lazy">
+            <figcaption>Inside the café</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="food">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1600&q=70" alt="Penne all'arrabbiata" loading="lazy">
+            <figcaption>Penne all'arrabbiata</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="coffee">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=70" alt="Latte art" loading="lazy">
+            <figcaption>Latte art</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="ambience">
+            <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=1600&q=70" alt="The garden corner" loading="lazy">
+            <figcaption>The garden corner</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="food">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=70" alt="Panna cotta alle fragole" loading="lazy">
+            <figcaption>Panna cotta alle fragole</figcaption>
+          </figure>
+          <figure class="gallery-item" data-type="coffee">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&h=560&q=70" data-large="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1600&q=70" alt="Iced Spanish latte" loading="lazy">
+            <figcaption>Iced Spanish latte</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" role="dialog" aria-label="Photo viewer">
+      <button class="lb-close" aria-label="Close">&times;</button>
+      <button class="lb-prev" aria-label="Previous photo">&#8249;</button>
+      <img src="" alt="">
+      <button class="lb-next" aria-label="Next photo">&#8250;</button>
+      <p></p>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo-transparent.png" alt="La Dolce Café logo" class="footer-logo">
+          <p>An Italian café on the sand at Palolem Beach. Espresso in the morning, pizza by sunset, gelato any time.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reserve.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Palolem Beach Road</li>
+            <li>Canacona, South Goa 403702</li>
+            <li>Open daily · 8 AM – 11 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+            <li><a href="mailto:hello@ladolcegoa.in">hello@ladolcegoa.in</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram · @ladolce.palolem</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> La Dolce Café, Palolem. All rights reserved.</span>
+        <span>Photos: Unsplash · Website by Sakshm Ohri</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/919999999999?text=Hi%20La%20Dolce!" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.6C29.1 8.6 23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.1 9.9 10 5.1 16 5.1s10.9 4.8 10.9 10.6S21.9 26.1 16 26.1zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
